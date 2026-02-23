@@ -4,15 +4,15 @@
 
 ### Getting Started
 
-- [[Setup Guide]]
-- [[User Guide]]
+- [[Setup Guide|Setup-Guide]]
+- [[User Guide|User-Guide]]
 
 ### Administration
 
-- [[Admin Guide]]
-- [[Data Model]]
+- [[Admin Guide|Admin-Guide]]
+- [[Data Model|Data-Model]]
 
 ### Support
 
-- [[Troubleshooting]]
-- [[FAQ]]
+- [[Troubleshooting|Troubleshooting]]
+- [[FAQ|FAQ]]
